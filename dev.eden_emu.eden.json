@@ -1,0 +1,107 @@
+{
+    "app-id": "dev.eden_emu.eden",
+    "runtime": "org.kde.Platform",
+    "runtime-version": "6.12",
+    "sdk": "org.kde.Sdk",
+    "command": "eden-launcher",
+    "sdk-extensions": ["org.freedesktop.Sdk.Extension.llvm23"],
+    "finish-args": [
+        "--share=network",
+        "--share=ipc",
+        "--socket=wayland",
+        "--socket=fallback-x11",
+        "--socket=pulseaudio",
+        "--device=dri",
+        "--device=input",
+        "--device-if=all:!has-input-device",
+        "--filesystem=xdg-run/app/com.discordapp.Discord:create",
+        "--env=QT_QPA_PLATFORM=wayland;xcb"
+    ],
+    "modules": [
+        {
+            "name": "cmake",
+            "buildsystem": "cmake-ninja",
+            "config-opts": [
+                "-DBUILD_TESTING=OFF",
+                "-DCMAKE_BUILD_TYPE=Release"
+            ],
+            "sources": [
+                {
+                    "type": "git",
+                    "url": "https://github.com/Kitware/CMake",
+                    "commit": "0bca5ed0ddac81c0201c8ff9979e495cf16c7ca0"
+                }
+            ]
+        },
+        {
+            "name": "eden",
+            "buildsystem": "cmake-ninja",
+            "build-options": {
+                "append-path": "/usr/lib/sdk/llvm23/bin",
+                "prepend-ld-library-path": "/usr/lib/sdk/llvm23/lib",
+                "strip": true,
+                "no-debuginfo": true,
+                "arch": {
+                    "x86_64": {
+                        "cflags": "-march=x86-64-v3 -mtune=generic -O3 -pipe",
+                        "cxxflags": "-march=x86-64-v3 -mtune=generic -O3 -pipe"
+                    },
+                    "aarch64": {
+                        "cflags": "-march=armv8-a -mtune=generic -O3 -pipe",
+                        "cxxflags": "-march=armv8-a -mtune=generic -O3 -pipe"
+                    }
+                }
+            },
+            "builddir": true,
+            "config-opts": [
+                "-DBUILD_TESTING=OFF",
+                "-DCMAKE_BUILD_TYPE=Release",
+                "-DNIGHTLY_BUILD=OFF",
+                "-DYUZU_ROOM_STANDALONE=OFF",
+                "-DYUZU_STATIC_BUILD=OFF",
+                "-DYUZU_CMD=OFF",
+                "-DYUZU_USE_BUNDLED_QT=OFF",
+                "-DYUZU_USE_BUNDLED_SIRIT=OFF",
+                "-DYUZU_USE_BUNDLED_FFMPEG=OFF",
+                "-DYUZU_USE_BUNDLED_OPENSSL=OFF",
+                "-DYUZU_USE_BUNDLED_SDL3=OFF",
+                "-Dzstd_FORCE_BUNDLED=OFF",
+                "-DVulkanHeaders_FORCE_BUNDLED=ON",
+                "-DYUZU_USE_QT_MULTIMEDIA=OFF",
+                "-DYUZU_USE_QT_WEB_ENGINE=OFF",
+                "-DENABLE_QT_TRANSLATION=ON",
+                "-DENABLE_UPDATE_CHECKER=OFF",
+                "-DUSE_DISCORD_PRESENCE=ON",
+                "-DENABLE_LTO=OFF",
+                "-DENABLE_CUBEB=OFF",
+                "-DYUZU_DISABLE_LLVM=ON"
+            ],
+            "post-install": [
+                "desktop-file-edit --set-key Exec --set-value eden-launcher /app/share/applications/dev.eden_emu.eden.desktop"
+            ],
+            "sources": [
+                "dependencies.json",
+                {
+                    "type": "git",
+                    "url": "https://git.eden-emu.dev/eden-emu/eden.git",
+                    "commit": "db6678994b3e10eba37c7d7b39601c7224f966c1"
+                }
+            ]
+        },
+        {
+            "name": "eden-flatpak",
+            "buildsystem": "simple",
+            "build-commands": [
+                "install -Dm755 eden-launcher.sh /app/bin/eden-launcher",
+                "install -Dm644 dev.eden_emu.eden.metainfo.xml /app/share/metainfo/dev.eden_emu.eden.metainfo.xml"
+            ],
+            "sources": [
+                {
+                    "type": "git",
+                    "url": "https://github.com/seraphicfae/dev.eden_emu.eden",
+                    "commit": "f6e47787633d994d77bbcea6b6e53083f433ed56"
+                }
+            ]
+        }
+    ]
+}
