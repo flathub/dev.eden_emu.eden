@@ -1,11 +1,12 @@
-From 0d9fcaac502d5f9e17c2fa74d63d248d6389fba6 Mon Sep 17 00:00:00 2001
+From e26103c9a28cc497bcb709bec66dcb6402cf00b4 Mon Sep 17 00:00:00 2001
 From: Mei Mei <seraphicfae@proton.me>
-Date: Tue, 29 Dec 2026 03:52:45 -0500
+Date: Tue, 29 Dec 2026 05:05:33 -0500
 Subject: [PATCH] add sigcontext include
 
 ---
- src/core/arm/nce/arm_nce.cpp | 1 +
- 1 file changed, 1 insertion(+)
+ src/core/arm/nce/arm_nce.cpp           | 1 +
+ src/core/arm/nce/interpreter_visitor.h | 1 +
+ 2 files changed, 2 insertions(+)
 
 diff --git a/src/core/arm/nce/arm_nce.cpp b/src/core/arm/nce/arm_nce.cpp
 index 0febf2a0aa..153e054e4c 100644
@@ -19,5 +20,18 @@ index 0febf2a0aa..153e054e4c 100644
  
  import common.memory;
  import common.types;
+diff --git a/src/core/arm/nce/interpreter_visitor.h b/src/core/arm/nce/interpreter_visitor.h
+index c86e7dae33..578408377c 100644
+--- a/src/core/arm/nce/interpreter_visitor.h
++++ b/src/core/arm/nce/interpreter_visitor.h
+@@ -11,6 +11,7 @@
+ #include <signal.h>
+ #include <unistd.h>
+ #include <span>
++#include <asm/sigcontext.h>
+ 
+ #include "core/hle/kernel/k_thread.h"
+ #include "core/memory.h"
 -- 
+2.98.0
 
