@@ -83,7 +83,7 @@
                 "dependencies.json",
                 {
                     "type": "git",
-                    "url": "https://git.eden-emu.dev/eden-emu/eden.git",
+                    "url": "https://github.com/eden-emulator/mirror",
                     "commit": "db6678994b3e10eba37c7d7b39601c7224f966c1"
                 }
             ]
