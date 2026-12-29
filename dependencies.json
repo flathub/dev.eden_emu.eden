@@ -38,15 +38,17 @@
     },
     {
         "type": "file",
-        "url": "https://github.com/jimmy-park/openssl-cmake/archive/4.1.0.tar.gz",
-        "sha512": "249608febb988bcfaea229b800482d963f5d735bad501e99853677c7443b22dd67d8daa71fb3beb153e68ce7b0cae30aff59c7f8a1c5ee4599426d5f83501160",
-        "dest": ".cache/cpm/openssl-cmake"
+        "url": "https://github.com/crueter-ci/OpenSSL/releases/download/4.1.1-1797747850-e6d19b7ea8/openssl-linux-amd64-4.1.1-1797747850-e6d19b7ea8.tar.zst",
+        "sha512": "a72bd7ec8ef2ec3492d56b968753fdc1b832b48cf0c46a8cc52d47f6f941eaf52a82599afa865f275eb68cf464fa2077aff6cacafab7049683e04246fccc7a98",
+        "dest": ".cache/cpm/openssl",
+        "only-arches": ["x86_64"]
     },
     {
         "type": "file",
-        "url": "https://github.com/openssl/openssl/archive/refs/tags/openssl-4.1.1.tar.gz",
-        "sha512": "c59f19c3cc2a24d533a467609acc209d2778746e0662da0a61bedf012ea3e485c186b5d6c04dc617a63498d4455733933a416f83018e1da4b5565fd628a65c7a",
-        "dest": ".cache/cpm/openssl"
+        "url": "https://github.com/crueter-ci/OpenSSL/releases/download/4.1.1-1797747850-e6d19b7ea8/openssl-linux-aarch64-4.1.1-1797747850-e6d19b7ea8.tar.zst",
+        "sha512": "d59e436b1df504ed69b112fe60247fd3f6e432459347c7910a8b2838935b1eadc325995cae6af83a7b5f1fe248df37eaa19582abac49832336d5426335bdea89",
+        "dest": ".cache/cpm/openssl",
+        "only-arches": ["aarch64"]
     },
     {
         "type": "file",

@@ -63,7 +63,7 @@
                 "-DYUZU_USE_BUNDLED_QT=OFF",
                 "-DYUZU_USE_BUNDLED_SIRIT=OFF",
                 "-DYUZU_USE_BUNDLED_FFMPEG=OFF",
-                "-DYUZU_USE_BUNDLED_OPENSSL=OFF",
+                "-DYUZU_USE_BUNDLED_OPENSSL=ON",
                 "-DYUZU_USE_BUNDLED_SDL3=OFF",
                 "-Dzstd_FORCE_BUNDLED=OFF",
                 "-DVulkanHeaders_FORCE_BUNDLED=ON",
