@@ -1,0 +1,23 @@
+From 0d9fcaac502d5f9e17c2fa74d63d248d6389fba6 Mon Sep 17 00:00:00 2001
+From: Mei Mei <seraphicfae@proton.me>
+Date: Tue, 29 Dec 2026 03:52:45 -0500
+Subject: [PATCH] add sigcontext include
+
+---
+ src/core/arm/nce/arm_nce.cpp | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/src/core/arm/nce/arm_nce.cpp b/src/core/arm/nce/arm_nce.cpp
+index 0febf2a0aa..153e054e4c 100644
+--- a/src/core/arm/nce/arm_nce.cpp
++++ b/src/core/arm/nce/arm_nce.cpp
+@@ -18,6 +18,7 @@
+ #include <signal.h>
+ #include <sys/syscall.h>
+ #include <unistd.h>
++#include <asm/sigcontext.h>
+ 
+ import common.memory;
+ import common.types;
+-- 
+

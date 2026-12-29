@@ -100,6 +100,11 @@
                     "type": "git",
                     "url": "https://github.com/seraphicfae/dev.eden_emu.eden",
                     "commit": "f6e47787633d994d77bbcea6b6e53083f433ed56"
+                },
+                {
+                    "type": "patch",
+                    "path": "0001-add-sigcontext-include.patch",
+                    "only-arches": ["aarch64"]
                 }
             ]
         }
