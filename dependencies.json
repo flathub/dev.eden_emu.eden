@@ -1,0 +1,120 @@
+[
+    {
+        "type": "file",
+        "url": "https://github.com/eden-emulator/ext-boost/releases/download/1.92.0/boost-1.92.0.tar.zst",
+        "sha512": "681d97be4386767662e230b2e7c9754d45e709cc5db4e747c23c27d1f5b0e87770bdf19b0bc44dcb0e8349324887bbb8fffb432098f4d0ce74a5043021a90afc",
+        "dest": ".cache/cpm/boost"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/eden-emulator/discord-rpc/archive/2f5ef314a8.tar.gz",
+        "sha512": "7efa4068ba89cce86db8dabea76e05dce53d1ad03925351f492b0cef79dd9d7229917dfed47e42c966805be108c6a5caaa6347f3e4f81d39caa92c108fc3d02c",
+        "dest": ".cache/cpm/discordrpc"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/lsalzman/enet/archive/refs/tags/v1.3.18.tar.gz",
+        "sha512": "a0d2fa8c957704dd49e00a726284ac5ca034b50b00d2b20a94fa1bbfbb80841467834bfdc84aa0ed0d6aab894608fd6c86c3b94eee46343f0e6d9c22e391dbf9",
+        "dest": ".cache/cpm/enet"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/crueter/hydrocarbon/archive/f4ec2a3754.tar.gz",
+        "sha512": "e08520daa8acc6dcb3c181b1311f3386858907965eca1df5ff70b9f2b729bdacec3b54e5c852e89864d3e5dde6f83eb2b14e8f601b11d6b21963386e0a051d93",
+        "dest": ".cache/cpm/hydrocarbon"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/crueter/jacinth/archive/refs/tags/0.1.0.tar.gz",
+        "sha512": "bba5f830724013b334043b0fc783ced7e478c8d2691d2ee6dafc92ce5df4866b2d656a1ee5ffe3e4b75d11e4ae3a4dc86b7578f9a73c438909fd54775540e6af",
+        "dest": ".cache/cpm/jacinth"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/eden-emulator/oaknut/archive/refs/tags/v2.0.3.tar.gz",
+        "sha512": "9697e80a7d5d9bcb3ce51051a9a24962fb90ca79d215f1f03ae6b58da8ba13a63b5dda1b4dde3d26ac6445029696b8ef2883f4e5a777b342bba01283ed293856",
+        "dest": ".cache/cpm/oaknut",
+        "only-arches": ["aarch64"]
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/crueter-ci/OpenSSL/releases/download/4.1.1-1797747850-e6d19b7ea8/openssl-linux-amd64-4.1.1-1797747850-e6d19b7ea8.tar.zst",
+        "sha512": "a72bd7ec8ef2ec3492d56b968753fdc1b832b48cf0c46a8cc52d47f6f941eaf52a82599afa865f275eb68cf464fa2077aff6cacafab7049683e04246fccc7a98",
+        "dest": ".cache/cpm/openssl",
+        "only-arches": ["x86_64"]
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/crueter-ci/OpenSSL/releases/download/4.1.1-1797747850-e6d19b7ea8/openssl-linux-aarch64-4.1.1-1797747850-e6d19b7ea8.tar.zst",
+        "sha512": "d59e436b1df504ed69b112fe60247fd3f6e432459347c7910a8b2838935b1eadc325995cae6af83a7b5f1fe248df37eaa19582abac49832336d5426335bdea89",
+        "dest": ".cache/cpm/openssl",
+        "only-arches": ["aarch64"]
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/stachenov/quazip/archive/2e95c9001b.tar.gz",
+        "sha512": "609c240c7f029ac26a37d8fbab51bc16284e05e128b78b9b9c0e95d083538c36047a67d682759ac990e4adb0eeb90f04f1ea7fe2253bbda7e7e3bcce32e53dd8",
+        "dest": ".cache/cpm/quazip-qt6"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/crosire/reshade/archive/refs/tags/v6.8.0.tar.gz",
+        "sha512": "6fc9b39821ca6e2d91160f05846b3a42159fec759f5d6fba91d1a57801a1bdaf6047740578c136f0b1a60a9c29ad160d87dbfe0dbfbcdf6ea879a8a078377b8c",
+        "dest": ".cache/cpm/reshade"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/brofield/simpleini/archive/refs/tags/v4.25.tar.gz",
+        "sha512": "b937c18a7b6277d77ca7ebfb216af4984810f77af4c32d101b7685369a4bd5eb61406223f82698e167e6311a728d07415ab59639fdf19eff71ad6dc2abfda989",
+        "dest": ".cache/cpm/simpleini"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/eden-emulator/sirit/archive/refs/tags/v1.0.5.tar.gz",
+        "sha512": "b7cd6885acae3fc8698288d19febba0dd45e4a02a2b6563d2eb995a988d0847046e8d16a5dea7e0bf832b4321bcec134cdbafc553f6ede039e4cf34525c5dce5",
+        "dest": ".cache/cpm/sirit"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/KhronosGroup/SPIRV-Headers/archive/refs/tags/vulkan-sdk-1.4.341.0.tar.gz",
+        "sha512": "d624371dd455c66a300344c89812598ffe11b5eedba555779f789e85c29dc67317741858c60e0744a1e6755cc0d2759b8659f0674f4cc31479c4cb6fc25ed23b",
+        "dest": ".cache/cpm/spirv-headers"
+    },
+    {
+        "type": "file",
+        "url": "https://git.eden-emu.dev/eden-emu/tzdb_to_nx/releases/download/230326/230326.tar.gz",
+        "sha512": "cce65a12bf90f4ead43b24a0b95dfad77ac3d9bfbaaf66c55e6701346e7a1e44ca5d2f23f47ee35ee02271eb1082bf1762af207aad9fb236f1c8476812d008ed",
+        "dest": ".cache/cpm/nx_tzdb"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/KhronosGroup/Vulkan-Headers/archive/refs/tags/v1.4.345.tar.gz",
+        "sha512": "d2846ea228415772645eea4b52a9efd33e6a563043dd3de059e798be6391a8f0ca089f455ae420ff22574939ed0f48ed7c6ff3d5a9987d5231dbf3b3f89b484b",
+        "dest": ".cache/cpm/vulkanheaders"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator/archive/refs/tags/v3.3.0.tar.gz",
+        "sha512": "deb5902ef8db0e329fbd5f3f4385eb0e26bdd9f14f3a2334823fb3fe18f36bc5d235d620d6e5f6fe3551ec3ea7038638899db8778c09f6d5c278f5ff95c3344b",
+        "dest": ".cache/cpm/vulkanmemoryallocator"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/KhronosGroup/Vulkan-Utility-Libraries/archive/refs/tags/v1.4.345.tar.gz",
+        "sha512": "114f6b237a6dcba923ccc576befb5dea3f1c9b3a30de7dc741f234a831d1c2d52d8a224afb37dd57dffca67ac0df461eaaab6a5ab5e503b393f91c166680c3e1",
+        "dest": ".cache/cpm/vulkanutilitylibraries"
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/herumi/xbyak/archive/refs/tags/v7.40.1.tar.gz",
+        "sha512": "e0aa0a603dd3ac1a39d82213df1e73c042831aec2d6b2fe382c899651eaae4ed7e8aeb6be9c41ea0097087c9d091961ab18f313cd6a9e10d621715ffd49bfe36",
+        "dest": ".cache/cpm/xbyak",
+        "only-arches": ["x86_64"]
+    },
+    {
+        "type": "file",
+        "url": "https://github.com/kinnay/zbic/archive/11b08f2712264bbed731545085cbd9702096ceb7.tar.gz",
+        "sha512": "fbe2f37986377d7f0d96ae3224c80b5971df6e8b6961f68061f1975ebb2e8cb78f07b90f014b007be4023dbf5513581504e7f7d61a5237cb2a8a7a61ae11e482",
+        "dest": ".cache/cpm/zbic"
+    }
+]
